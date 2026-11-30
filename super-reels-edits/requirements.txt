@@ -1,0 +1,5 @@
+Pillow>=10
+freetype-py
+uharfbuzz
+numpy
+scipy

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Super Reels Edits"
+  short_description: "Adobe-first editing for reels and short videos"
+  default_prompt: "Use $super-reels-edits to edit the attached footage and export a polished short video."
