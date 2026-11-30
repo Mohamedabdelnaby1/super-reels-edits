@@ -1,0 +1,32 @@
+{
+  "fps": 25,
+  "duration_frames": 300,
+  "protected": [
+    {"name": "Host introduces the dish", "timeline": [0, 42]},
+    {"name": "Host tastes and gives the verdict", "timeline": [215, 300]}
+  ],
+  "cutaways": [
+    {
+      "name": "Show the crunch",
+      "timeline": [53, 87],
+      "cue_frame": 56,
+      "cue": "Listen to that crunch",
+      "purpose": "Show the crust break while the synchronized production sound plays",
+      "source": {"asset": "Detail of the crust breaking", "available": [0, 100], "selection": [14, 48]},
+      "entry": "match",
+      "exit": "cut",
+      "return_to": "Presenter completes the sentence"
+    },
+    {
+      "name": "Show the glaze",
+      "timeline": [128, 180],
+      "cue_frame": 136,
+      "cue": "Then the sauce goes on",
+      "purpose": "Hold the pour and its result long enough to read the texture",
+      "source": {"asset": "Close view of the real sauce pour", "available": [2, 136], "selection": [30, 82]},
+      "entry": "cut",
+      "exit": "blend",
+      "return_to": "Presenter raises the fork before tasting"
+    }
+  ]
+}

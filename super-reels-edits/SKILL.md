@@ -10,14 +10,14 @@ Deliver a finished video and an editable Adobe project. Build the pacing, typogr
 ## Start from the footage
 
 1. Identify the requested revision or deliverable, platform, target duration, framing and style. Inspect source formats, takes, speaker identity, audio and reference material. Start from the last approved project for revisions and save a versioned copy.
-2. For dialogue, select complete spoken takes and sync cleaned audio before editing. Use Auphonic when requested and authorized. Preserve natural timing and pitch by default. Use 1.15× when requested or selected for a fast speech-led profile. For action, music-led and observational edits, set timing from the footage and sound.
-3. Make a timeline map linking cuts, product or subject reveals, gestures, key words, B-roll, framing and audible cues. Start with the strongest relevant beat. Preserve continuity across named passages and leave space for the moment the viewer needs to register.
+2. For dialogue, identify the intended speaker and [clean and sync the voice](references/dialogue-cleanup.md) before detailed cutting or captions. Use Auphonic when requested and the selected material is authorized for upload. Keep dialogue at 1.00× unless the user chooses acceleration. Apply the chosen speed once to matching audio and video, preserving speech pitch.
+3. Build [a beat map and B-roll plan](references/dynamic-editing.md) linking edits, movement, key words, cutaways and sound. Start with the strongest relevant beat, build contrast into the rhythm and preserve uninterrupted passages.
 
 ## Build in Adobe
 
 Use Premiere Pro MCP for the main sequence, trims, audio mix, Lumetri, delivery and readback. Use After Effects MCP for focused composites, tracked labels, motion graphics and complex typography when its live bridge and the required tools are available. Prepare and test both hosts using the [Adobe MCP setup guide](references/adobe-mcp.md). Distinguish server registration, live host connection, capability and verified rendered output.
 
-- [Editorial practice](references/editorial.md) covers pacing, inserts, continuity and grading.
+- [Editorial practice](references/editorial.md) covers source selection, continuity and grading.
 - [Progressive captions](references/kinetic-captions.md) covers compact Arabic and English type, word cues and the reusable alpha renderer. Use native captions or a suitable font and layout for other languages. Apply the same speech-alignment and readability checks.
 - [Motion and sound](references/studio-motion-and-sound.md) contains reusable camera curves, transitions, product and subject accents, and separate timed effects.
 - [Adobe production](references/adobe-production.md) covers replacing a layer without disturbing the edit, export QA, before and after, and archiving.
@@ -25,7 +25,7 @@ Use Premiere Pro MCP for the main sequence, trims, audio mix, Lumetri, delivery 
 ## Adapt the finishing profile
 
 - Use vertical 9:16 for Reels, TikTok and Shorts when appropriate. Respect horizontal, square and other requested layouts and source playback cadence. Check each requested crop independently.
-- Keep visual changes purposeful. Design camera emphasis around a gesture or key word, and use relevant B-roll or motion graphics to support the story. Verify the exact item before adding a transparent product image. Use source or appropriately reusable assets, and confirm any requested video generation settings live.
+- Let the viewer register each important action. Use B-roll to reveal, demonstrate or verify what is happening. Keep the important hands, faces, labels and UI clear before, through and after the cut.
 - Grade exposure, white balance, skin, product and highlight detail before styling. Use a red and magenta studio look when it fits the brief and the set lighting. Choose a palette appropriate to the footage for other genres.
 - Keep dialogue intelligible and effects audible at their action beats. Match music to the brief and usage rights. Use a dry, dialogue-led mix when requested and a music-led edit when it suits the format.
 - Keep a compact bilingual caption style for Arabic speaker reels by default. Use one to three Arabic words per group, reveal words as spoken, move the whole group and accent the key word briefly. Keep type out of the way of the subject and platform controls.

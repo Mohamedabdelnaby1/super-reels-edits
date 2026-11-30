@@ -1,0 +1,32 @@
+{
+  "fps": 25,
+  "duration_frames": 450,
+  "protected": [
+    {"name": "Presenter states the expected outcome", "timeline": [0, 60]},
+    {"name": "Presenter recap and closing", "timeline": [359, 450]}
+  ],
+  "cutaways": [
+    {
+      "name": "Show the setting",
+      "timeline": [92, 166],
+      "cue_frame": 101,
+      "cue": "Open the export settings",
+      "purpose": "Show the actual click and hold the resulting panel",
+      "source": {"asset": "Screen recording of the export settings", "available": [0, 250], "selection": [18, 92]},
+      "entry": "cut",
+      "exit": "cut",
+      "return_to": "Presenter explains why the setting matters"
+    },
+    {
+      "name": "Compare the two results",
+      "timeline": [248, 332],
+      "cue_frame": 265,
+      "cue": "Here is what changed",
+      "purpose": "Show the comparison long enough for the viewer to inspect the detail",
+      "source": {"asset": "An actual screen comparison of the outputs", "available": [0, 160], "selection": [30, 114]},
+      "entry": "cut",
+      "exit": "cut",
+      "return_to": "Presenter summarizes the difference"
+    }
+  ]
+}

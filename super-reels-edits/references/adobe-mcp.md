@@ -46,3 +46,18 @@ In a fresh Codex session, call the connector's `run_script` with `getProjectInfo
 Use the installed connector's help to confirm which composition, keyframe or effect operations it exposes. Work in an isolated composition and verify its dimensions, frame rate, handles and alpha. Render with a supported Adobe route or import a verified alpha intermediate into Premiere. If the bridge remains unavailable, the bundled caption and motion tools and native Premiere workflow can still deliver supported edits. Disclose the Adobe surface actually used.
 
 - [After Effects MCP upstream](https://github.com/Dakkshin/after-effects-mcp)
+
+## Claude Code
+
+Copy the same skill folder to `~/.claude/skills/super-reels-edits/` for personal use, or to `.claude/skills/super-reels-edits/` within a project. Call `/super-reels-edits` in Claude Code. The Premiere and After Effects hosts and panels are the same as above. Use Claude's local stdio registration for both servers.
+
+```sh
+claude mcp add --scope user --transport stdio premiere-pro -- node "/absolute/path/to/premiere-pro-mcp/dist/index.js"
+claude mcp add --scope user --transport stdio after-effects -- node "/absolute/path/to/after-effects-mcp/build/index.js"
+claude mcp list
+```
+
+Use your actual Node executable and installed entrypoints. Supply local environment overrides with `--env` as needed. In Claude Code, check `/mcp` and then run the live Adobe probes above. If only a cloud session is available, use it for the brief, transcript, paper edit and asset planning. Run the Adobe timeline edits and export from a session that can reach the local hosts.
+
+- [Claude Code skills and install locations](https://code.claude.com/docs/en/skills)
+- [Claude Code local MCP setup](https://code.claude.com/docs/en/mcp)

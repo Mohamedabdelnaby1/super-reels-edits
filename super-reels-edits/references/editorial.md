@@ -4,7 +4,7 @@
 
 Inventory each source's rotation, dimensions, frame rate, audio and length. Label speakers and alternate takes. For each selected range record the source In and Out, timeline In and Out, playback speed and dialogue file. Use both picture and audio to identify the speaker, especially when a prompt is audible over a silent presenter.
 
-For a dialogue-led edit, select the intended voice and clean it before detailed cutting. Use [Auphonic](https://auphonic.com/landing) when requested and authorized. Check whether cleanup has brought up background speech or damaged word endings. Use a clean alternate or a precise edit between complete words to exclude audible prompting. Compare the cleaned output with the recording and establish a sync anchor. Apply the chosen speed to dialogue and matching picture once, preserving pitch. Check sync after retiming, then use the resulting timeline for captions and sound cues.
+For a dialogue-led edit, follow the [dialogue cleanup and sync workflow](dialogue-cleanup.md) before detailed cutting. Verify the intended speaker, complete words and mouth sync before building captions and sound cues.
 
 Match the spine of the edit to its subject. Keep speaker-led edits readable at sentence and gesture boundaries. In a tutorial, preserve the action needed to follow the step. In food and product work, time texture inserts to the relevant action or claim. In event, travel and action recaps, use changes in scale, direction, location and ambient sound to establish progression. In music-led edits, vary the length of the shot within the musical phrase and place the strongest cut or reveal on the strongest beat.
 
@@ -14,7 +14,7 @@ Compare alternate takes for the actual pronunciation of product and brand names.
 
 ## Inserts and cut edges
 
-Write each insert against a concrete phrase. Show a useful process, material or object, such as steam, resin, wood grain or atomization. Give the opening a clear visual promise tied to the actual content. Prefer supplied material or media with appropriate reuse terms. Keep provenance for stock or generated assets.
+Write each insert against a concrete phrase using the [dynamic editing and B-roll plan](dynamic-editing.md). Give the opening a clear visual promise tied to the actual content. Keep provenance for stock or generated assets.
 
 When [Google Flow](https://flow.google.com/) is requested, verify the selected model, aspect ratio and result count in the current interface. Generate only what supports the edit. Specify the action, material, framing and camera move, then review candidates for product identity, distorted text, unrelated objects and usable handles. Use real product footage for recognizable packaging, with generated material reserved for supporting visuals when appropriate.
 
